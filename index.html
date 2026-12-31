@@ -269,5 +269,11 @@ $('sw').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const 
  b.textContent=ok?'Copiado':'No se pudo copiar';setTimeout(()=>b.textContent=b.dataset.v,1000)};
 render();
 </script>
+ <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
+
 </body>
 </html>
